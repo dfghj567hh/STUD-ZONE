@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résumé - Appareil Digestif</title>
+    <link rel="stylesheet" href="templatemo-glossy-touch.css">
+    <style>
+        h1 {
+            color: white;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .container {
+            margin: 20px auto;
+            max-width: 800px;
+            color: white;
+        }
+        .pdf-list {
+            list-style: none;
+            padding: 0;
+        }
+        .pdf-list li {
+            margin-bottom: 10px;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+        .pdf-list li:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+        .pdf-list a {
+            color: lightblue;
+            text-decoration: none;
+            font-size: 1.2em;
+        }
+        .pdf-list a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="glass">
+            <a href="appareil-digestif.html">Retour </a>
+        </nav>
+    </header>
+    <main>
+        <h1>Résumé - Appareil Digestif</h1>
+        <div class="container">
+            <ul class="pdf-list">
+                <li><a href="pdf/rés digestif by.Onjine .pdf" target="_blank">1-Rés digestif by.Onjine .pdf</a></li>
+                <li><a href="pdf/PERITOINE.pdf" target="_blank">2-PERITOINE.pdf</a></li>
+                <li><a href="pdf/Essentiel_Digestif_Mousleh.pdf" target="_blank">3-Essentiel_Digestif_Mousleh.pdf</a></li>
+                <li><a href="pdf/2- Le précis du système digestif.pdf" target="_blank">4-Le précis du système digestif.pdf</a></li>
+                <li><a href="pdf/3- La paroi abdominale antérolatérale.pdf" target="_blank">5-La paroi abdominale antérolatérale.pdf</a></li>
+                <li><a href="pdf/Histologie digestive .pdf" target="_blank">6-Histologie digestive .pdf</a></li>
+                <li><a href="pdf/TiryaQ_s Prescription UE2 digestif (complet).pdf" target="_blank">7-TiryaQ_s Prescription UE2 digestif (complet).pdf</a></li>
+                <li><a href="pdf/La série KF - QCM Digestif.pdf" target="_blank">8-La série KF - QCM Digestif.pdf</a></li>
+                <li><a href="pdf/appareil digestif .PDF" target="_blank">9-Appareil digestif .PDF</a></li>
+            </ul>
+            <input type="file" id="pdf-file" accept="application/pdf" onchange="openPDFInBrowser()" />
+        </div>
+    </main>
+    <script>
+        function openPDFInBrowser() {
+            const fileInput = document.getElementById('pdf-file');
+            const file = fileInput.files[0];
+            if (file) {
+                const fileURL = URL.createObjectURL(file);
+                window.open(fileURL, '_blank');
+            }
+        }
+    </script>
+</body>
+</html>
